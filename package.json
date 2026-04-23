@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "test-emails": "npx tsx scripts/send-test-emails.ts",
+    "db:push": "drizzle-kit push",
     "extract-hitsport": "npx tsx scripts/extract-hitsport-stream.ts"
   },
   "dependencies": {
